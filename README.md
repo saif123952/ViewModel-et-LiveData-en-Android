@@ -20,9 +20,10 @@ L'application suit le modèle **MVVM** (Model-View-ViewModel) :
 
 ## 4. Démonstration
 Voici un aperçu du fonctionnement de l'application :
+<img width="358" height="768" alt="image" src="https://github.com/user-attachments/assets/866f8e3b-9f81-4ca1-a20d-dc1689dd039b" />
+<img width="1107" height="458" alt="image" src="https://github.com/user-attachments/assets/17aa7379-10c6-4d66-94f8-4a27c0ddd75d" />
 
-![Capture d'écran de l'application](screenshot.png)
-*(Note : Remplacez ce fichier par une capture d'écran réelle de votre émulateur)*
+
 
 ## 5. Conclusion
 L'intégration du ViewModel et du LiveData permet de séparer proprement la logique de l'interface graphique. Cela rend le code plus testable, plus propre et évite les fuites de mémoire.
